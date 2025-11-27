@@ -1,0 +1,314 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>GMJ</title>
+    
+    
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loadingScreen" class="loading-screen">
+        <div class="loading-content">
+            <div class="loading-spinner"></div>
+            <div class="loading-text">GMJ</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar" id="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <h2>GMJ</h2>
+            </div>
+            <ul class="nav-menu" id="nav-menu">
+                <li class="nav-item">
+                    <a href="#home" class="nav-link" data-translate="nav.home">Beranda</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#about" class="nav-link" data-translate="nav.about">Tentang</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#vision" class="nav-link" data-translate="nav.vision">Visi & Misi</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#services" class="nav-link" data-translate="nav.services">Pelayanan</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#team" class="nav-link" data-translate="nav.team">Tim</a>
+                </li>
+                <li class="nav-item">
+                    <a href="#contact" class="nav-link" data-translate="nav.contact">Kontak</a>
+                </li>
+                <li class="nav-item">
+                    <div class="language-switcher">
+                        <div class="language-dropdown">
+                            <button class="language-btn" id="languageBtn">
+                                <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMTgiIHZpZXdCb3g9IjAgMCAyNCAxOCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjE4IiBmaWxsPSIjRkYwMDAwIi8+CjxwYXRoIGQ9Ik0wIDlIMjRWN0gwVjlaIiBmaWxsPSJ3aGl0ZSIvPgo8L3N2Zz4K" alt="Indonesia" class="flag-icon">
+                                <span>ID</span>
+                            </button>
+                            <div class="language-menu" id="languageMenu">
+                                <div class="language-option" data-lang="id">
+                                    <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMTgiIHZpZXdCb3g9IjAgMCAyNCAxOCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjE4IiBmaWxsPSIjRkYwMDAwIi8+CjxwYXRoIGQ9Ik0wIDlIMjRWN0gwVjlaIiBmaWxsPSJ3aGl0ZSIvPgo8L3N2Zz4K" alt="Indonesia" class="flag-icon">
+                                    <span>Indonesia</span>
+                                </div>
+                                <div class="language-option" data-lang="en">
+                                    <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMTgiIHZpZXdCb3g9IjAgMCAyNCAxOCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjE4IiBmaWxsPSIjMDAyNDY2Ii8+CjxwYXRoIGQ9Ik0wIDBIMjRWMThIMFYwWiIgZmlsbD0iI0ZGRkZGRiIvPgo8cGF0aCBkPSJNMTIgMEwyNCAxMkwxMiAyNEwwIDEyTDEyIDBaIiBmaWxsPSIjRkYwMDAwIi8+Cjwvc3ZnPgo=" alt="English" class="flag-icon">
+                                    <span>English</span>
+                                </div>
+                                <div class="language-option" data-lang="zh">
+                                    <img src="data:image/svg+xml;base64,PHN2ZyB3aWR0aD0iMjQiIGhlaWdodD0iMTgiIHZpZXdCb3g9IjAgMCAyNCAxOCIgZmlsbD0ibm9uZSIgeG1sbnM9Imh0dHA6Ly93d3cudzMub3JnLzIwMDAvc3ZnIj4KPHJlY3Qgd2lkdGg9IjI0IiBoZWlnaHQ9IjE4IiBmaWxsPSIjRkYwMDAwIi8+CjxwYXRoIGQ9Ik0wIDBIMjRWMThIMFYwWiIgZmlsbD0iI0ZGRkZGRiIvPgo8L3N2Zz4K" alt="中文" class="flag-icon">
+                                    <span>中文</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-background">
+            <div class="parallax-bg"></div>
+        </div>
+        <div class="hero-overlay"></div>
+        <div class="hero-content" data-aos="fade-up" data-aos-duration="1000">
+            <h1 class="hero-title">GRACE MINISTRY JOURNEY</h1>
+            <p class="hero-description" data-translate="hero.description">BERSAMA YESUS PASTI BISA!</p>
+        </div>
+    </section>
+
+    <!-- Divider Marquee -->
+    <div class="divider-marquee" aria-label="Pembatas section dengan teks berjalan">
+        <div class="divider-track">
+            <div class="divider-seq">
+                <span>BETHANY YESTOYA GMJ • </span>
+                <span>BETHANY YESTOYA GMJ • </span>
+                <span>BETHANY YESTOYA GMJ • </span>
+                <span>BETHANY YESTOYA GMJ • </span>
+                <span>BETHANY YESTOYA GMJ • </span>
+                <span>BETHANY YESTOYA GMJ • </span>
+                <span>BETHANY YESTOYA GMJ • </span>
+                <span>BETHANY YESTOYA GMJ • </span>
+            </div>
+            <div class="divider-seq" aria-hidden="true">
+                <span>BETHANY YESTOYA GMJ • </span>
+                <span>BETHANY YESTOYA GMJ • </span>
+                <span>BETHANY YESTOYA GMJ • </span>
+                <span>BETHANY YESTOYA GMJ • </span>
+                <span>BETHANY YESTOYA GMJ • </span>
+                <span>BETHANY YESTOYA GMJ • </span>
+                <span>BETHANY YESTOYA GMJ • </span>
+                <span>BETHANY YESTOYA GMJ • </span>
+            </div>
+        </div>
+    </div>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">GMJ</h2>
+            </div>
+            <div class="about-content">
+                <div class="about-text about-centered" data-aos="fade-up" data-aos-delay="200">
+                    <p class="about-description about-strong" data-translate="about.description">
+                        GMJ hadir sebagai wadah pertumbuhan iman dan kasih bagi setiap pribadi. 
+                        Kami percaya bahwa setiap perjalanan hidup adalah kesempatan untuk mengenal 
+                        kasih Kristus lebih dalam.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Vision & Mission Section -->
+    <section id="vision" class="vision-mission-section">
+        <div class="container">
+            <div class="vision-content" data-aos="fade-up" data-aos-duration="1000">
+                <div class="vision-mission-grid">
+                    <div class="vision-block" data-aos="fade-up" data-aos-delay="200">
+                        <h2 class="vision-title">VISI</h2>
+                        <div class="vision-text">
+                            <span class="vision-line">Grace, Ministry, Journey</span>
+                        </div>
+                    </div>
+                    <div class="mission-block" data-aos="fade-up" data-aos-delay="400">
+                        <h2 class="mission-title">MISI</h2>
+                        <div class="mission-text">
+                            <span class="mission-line">Membawa gereja sebagai gereja yang menyembah dan memuridkan</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section id="services" class="services">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title" data-translate="services.title">Pelayanan & Kegiatan</h2>
+            </div>
+            <div class="services-carousel">
+                <button class="carousel-btn prev-btn" id="prevBtn">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M15 18l-6-6 6-6"/>
+                    </svg>
+                </button>
+                <div class="services-container">
+                    <div class="services-track" id="servicesTrack">
+                        <div class="service-card" style="background-image: url('assets/img/ibadah-raya.jpg');">
+                            <div class="service-overlay"></div>
+                            <div class="service-content">
+                                <h3>Ibadah Raya</h3>
+                            </div>
+                        </div>
+                        <div class="service-card" style="background-image: url('assets/img/24-worship.jpg');">
+                            <div class="service-overlay"></div>
+                            <div class="service-content">
+                                <h3>24 Worship</h3>
+                            </div>
+                        </div>
+                        <div class="service-card" style="background-image: url('assets/img/chosen-generation.jpg');">
+                            <div class="service-overlay"></div>
+                            <div class="service-content">
+                                <h3>Chosen Generation</h3>
+                            </div>
+                        </div>
+                        <div class="service-card" style="background-image: url('assets/img/kidz.jpg');">
+                            <div class="service-overlay"></div>
+                            <div class="service-content">
+                                <h3>Kidz</h3>
+                            </div>
+                        </div>
+                        <div class="service-card" style="background-image: url('assets/img/gmj-fams.jpg');">
+                            <div class="service-overlay"></div>
+                            <div class="service-content">
+                                <h3>GMJ Fams</h3>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <button class="carousel-btn next-btn" id="nextBtn">
+                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                        <path d="M9 18l6-6-6-6"/>
+                    </svg>
+                </button>
+            </div>
+            <div class="carousel-dots">
+                <span class="dot active" data-slide="0"></span>
+                <span class="dot" data-slide="1"></span>
+                <span class="dot" data-slide="2"></span>
+                <span class="dot" data-slide="3"></span>
+                <span class="dot" data-slide="4"></span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Team Section -->
+    <section id="team" class="team">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <h2 class="section-title">GEMBALA</h2>
+            </div>
+            <div class="gembala-layout">
+                <div class="gembala-photo" data-aos="fade-right" data-aos-delay="200">
+                    <div class="photo-container">
+                        <div class="photo-placeholder">
+                            <span>PDP. JOHANNES DEPP</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="gembala-content" data-aos="fade-left" data-aos-delay="300">
+                    <div class="content-wrapper">
+                        <h3 class="gembala-name">PDP. JOHANNES DEPP</h3>
+                        <p class="gembala-role">GEMBALA</p>
+                        <div class="gembala-description">
+                            <p>PDP. Johannes Depp adalah gembala yang penuh dedikasi dalam melayani jemaat GMJ. Dengan hati yang penuh kasih dan visi yang jelas, beliau memimpin gereja dengan semangat untuk membawa setiap jiwa lebih dekat kepada Kristus.</p>
+                            <p>Melalui pelayanan yang setia dan komitmen yang kuat, PDP. Johannes Depp terus menginspirasi jemaat untuk bertumbuh dalam iman dan menjadi berkat bagi sesama dalam perjalanan bersama Tuhan.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <div class="contact-content">
+                <div class="contact-info" data-aos="fade-right">
+                    <h2 class="contact-title" data-translate="contact.title">Hubungi Kami</h2>
+                    <p class="contact-description" data-translate="contact.description">
+                        Kami senang mendengar dari Anda. Mari bergabung dalam perjalanan iman bersama kami.
+                    </p>
+                    <div class="contact-details">
+                        <div class="contact-item">
+                            <h4 data-translate="contact.address.title">Alamat</h4>
+                            <p data-translate="contact.address.text">Jl. Bali No.147 A, Karangtengah<br>Kec. Sananwetan, Kota Blitar, Jawa Timur 66137</p>
+                        </div>
+                        <div class="contact-item">
+                            <h4 data-translate="contact.worship.title">Ibadah Minggu</h4>
+                            <p data-translate="contact.worship.text">Pukul 09:00 WIB</p>
+                        </div>
+                        <div class="contact-item">
+                            <h4 data-translate="contact.contact.title">Kontak</h4>
+                            <p data-translate="contact.contact.text">+62 821-2014-1974<br>Sekretariat Gereja</p>
+                        </div>
+                    </div>
+                    <div class="social-media">
+                        <a href="#" class="social-link">Instagram</a>
+                        <a href="#" class="social-link">YouTube</a>
+                        <a href="#" class="social-link">WhatsApp</a>
+                    </div>
+                </div>
+                <div class="contact-form-container" data-aos="fade-left">
+                    <form class="contact-form" id="contactForm">
+                        <div class="form-group">
+                            <input type="text" id="name" name="name" placeholder="Nama Lengkap" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" id="email" name="email" placeholder="Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea id="message" name="message" placeholder="Pesan Anda" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="submit-btn" data-translate="contact.form.submit">Kirim Pesan</button>
+                    </form>
+                </div>
+            </div>
+            <div class="map-container" data-aos="fade-up" data-aos-delay="200">
+                <div class="map-square">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3949.9029942939433!2d112.16977787500846!3d-8.111359391917802!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2e78eb8a18eefe2f%3A0xc65ca31e732c7359!2sJl.%20Bali%20No.147%20A%2C%20Karangtengah%2C%20Kec.%20Sananwetan%2C%20Kota%20Blitar%2C%20Jawa%20Timur%2066137!5e0!3m2!1sid!2sid!4v1759834781558!5m2!1sid!2sid" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p data-translate="footer.copyright">&copy; 2025 GMJ – Grace Ministry Journey. All Rights Reserved.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script src="assets/js/translations.js"></script>
+    <script src="assets/js/script.js"></script>
+</body>
+</html>
